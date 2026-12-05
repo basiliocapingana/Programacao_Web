@@ -1,0 +1,184 @@
+body {
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    color: white;
+}
+
+:root {
+    --radius-topo: 30px;
+}
+
+.container {
+    width: 240px;
+    height: 550px;
+    border: 1px solid rgb(0, 4, 57);
+    background-color: rgb(4, 7, 44);
+    padding: 5px;
+    border-radius: var(--radius-topo);
+    box-shadow: 0 0 20px 5px rgb(4, 7, 44);
+
+    .topo {
+        width: 100%;
+        height: 55%;
+        border: 1px solid black;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        background-color: black;
+        padding: 0px 20px 20px 20px;
+        /* position: relative; */
+        border-radius: var(--radius-topo);
+
+        .coluna {
+            width: 80px;
+            height: 8px;
+            border: 1px solid rgb(54, 52, 52);
+            /* position: absolute;
+            top: 0%; */
+            margin-top: 10px;
+            border-radius: 8px;
+        }
+
+        .tela {
+            width: 90%;
+            height: 85%;
+            border: 1px solid black;
+            margin-top: 25px;
+            font-family: monospace;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            background-image: linear-gradient(60deg, rgb(63, 9, 143)40%, rgb(114, 38, 168), rgb(117, 70, 212));
+
+            .icones {
+                /* border-bottom: 1px solid gray; */
+                background-color: transparent;
+                width: 100%;
+                height: 25px;
+                margin-bottom: 10px;
+            }
+
+            .data {
+                /* border: 1px solid gray; */
+                display: flex;
+                align-items: center;
+
+                h1 {
+                    color: black;
+                }
+
+                p {
+                    text-align: center;
+                    color: white;
+                }
+            }
+        }
+
+        .marca {
+            /* position: absolute;
+            bottom: 0%; */
+            /* margin-bottom: 10px; */
+            display: flex;
+            align-items: center;
+            margin-top: 10px;
+
+            h2 {
+                font-family: serif;
+            }
+
+            p {
+                font-family: monospace;
+            }
+        }
+    }
+
+    .baixo {
+        height: 45%;
+        padding: 20px;
+        /* border: 1px solid gray; */
+
+        button {
+            cursor: pointer;
+        }
+
+        .btns1 {
+            /* border: 1px solid gray; */
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            position: relative;
+
+            .lado1 {
+                display: flex;
+                justify-content: space-between;
+            }
+
+
+            #btn-grande {
+                width: 60px;
+                height: 60px;
+                border-radius: 100%;
+                border: none;
+                background-color: transparent;
+                border: 4px double gray;
+                position: absolute;
+                top: 50%;
+                transform: translateY(-50%);
+                left: 34%;
+            }
+
+            .botoes {
+                width: 60px;
+                height: 24px;
+                border: none;
+                background-color: transparent;
+                border: 1px solid gray;
+                border-radius: 30px;
+            }
+
+            .dois-baixo {
+                #btn3 {
+                    color: green;
+                }
+
+                #btn4 {
+                    color: red;
+                }
+            }
+        }
+
+        .btns2 {
+            /* border: 1px solid gray; */
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 12px;
+
+            .lado2 {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .botoes {
+                width: 70px;
+                height: 28px;
+                border: none;
+                background-color: transparent;
+                border: 1px solid gray;
+                border-radius: 30px;
+            }
+        }
+    }
+}
