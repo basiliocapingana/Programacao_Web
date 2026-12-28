@@ -14,7 +14,7 @@ body {
 }
 
 .container {
-    width: 1000px;
+    width: 80%;
     border: 1px solid white;
     display: flex;
     justify-content: space-between;
@@ -48,7 +48,7 @@ body {
                 height: 40px;
                 background-color: transparent;
                 position: relative;
-                border: 1px solid orange;
+                /* border: 1px solid orange; */
 
                 input {
                     width: 100%;
@@ -62,7 +62,7 @@ body {
                 input:focus~label,
                 input:not(:placeholder-shown) {
                     top: -7px;
-                    font-size: 14px;
+                    font-size: 12px;
                     transform: translateY(0);
                 }
 
@@ -74,6 +74,54 @@ body {
                     cursor: pointer;
                     font-size: 16px;
                     transition: .7s;
+                }
+            }
+
+            .mostrar-senha {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .botao-login {
+                /* border: 1px solid; */
+                height: 85px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                button {
+                    width: 100px;
+                    height: 100px;
+                    border-radius: 100%;
+                    border: none;
+                    outline: none;
+                    /* border: 1px solid; */
+                    background-image: url(../img/uwp4957217.jpeg);
+                    background-position: center;
+                    background-size: cover;
+                    background-repeat: no-repeat;
+                    cursor: pointer;
+                    box-shadow: 0 0 12px rgb(13, 36, 239);
+                    position: relative;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    #login1 {
+                        position: absolute;
+                        left: 0;
+                    }
+
+                    #login2 {
+                        position: absolute;
+                        right: 0;
+                    }
+
+                    &:hover {
+                        transition: .7s;
+                        box-shadow: 0 0 12px rgb(0, 123, 255);
+                    }
                 }
             }
         }
